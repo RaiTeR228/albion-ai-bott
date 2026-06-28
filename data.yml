@@ -1,0 +1,6 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['fox_alive', 'fox_dead', 'wolf_alive', 'wolf_dead']
